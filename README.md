@@ -33,4 +33,5 @@ This project simulates spiking neural networks by tracking membrane potentials o
 git clone [https://github.com/navidvali/snn-simulator.git](https://github.com/navidvali/snn-simulator.git)
 cd snn-simulator
 # Install dependencies (update for your stack)
-pip install -r requirements.txt
+npm install
+npm run dev
